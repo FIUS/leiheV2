@@ -5,23 +5,40 @@ updates:
     directory: "/"
     schedule:
       interval: "weekly"
+    assignees:
+      - "IAmTomRiddl3"
   - package-ecosystem: npm
     directory: "/"
     schedule:
       interval: "weekly"
+    assignees:
+      - "IAmTomRiddl3"
+    fontend-npm:
+      applies-to: version-updates
+      update-types:
+        - "minor"
+        - "patch"
   - package-ecosystem: docker
     directory: "/"
     schedule:
       interval: "weekly"
+    assignees:
+      - "IAmTomRiddl3"
   - package-ecosystem: docker-compose
     directory: "/"
     schedule:
       interval: "weekly"
+    assignees:
+      - "IAmTomRiddl3"
   - package-ecosystem: gomod
     directory: "/"
     schedule:
       interval: "weekly"
+    assignees:
+      - "IAmTomRiddl3"
   - package-ecosystem: nix
     directory: "/"
     schedule:
       interval: "weekly"
+    assignees:
+      - "IAmTomRiddl3"
