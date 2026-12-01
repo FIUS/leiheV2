@@ -10,7 +10,7 @@
   "dependencies": {
     "html5-qrcode": "^2.3.8",
     "jsbarcode": "3.12.3",
-    "jszip": "3.10.1",
+    "jszip": "3.10.2",
     "qrcode-generator": "2.0.4"
   }
 }
