@@ -4,7 +4,7 @@
     "build:css": "tailwindcss -i ./static/css/tailwind.input.css -o ./static/css/tailwind.css --minify"
   },
   "devDependencies": {
-    "alpinejs": "3.17.5",
+    "alpinejs": "3.17.6",
     "tailwindcss": "4.3.5"
   },
   "dependencies": {
